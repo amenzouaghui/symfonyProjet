@@ -1,6 +1,7 @@
 <?php
  
 namespace App\Entity;
+use App\Entity\User;
  
 use App\Repository\CommandeRepository;
 use Doctrine\Common\Collections\ArrayCollection;

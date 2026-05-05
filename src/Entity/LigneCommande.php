@@ -2,7 +2,9 @@
  
 namespace App\Entity;
  
+use App\Entity\Commande;
 use App\Repository\LigneCommandeRepository;
+use App\Entity\Meuble;
 use Doctrine\ORM\Mapping as ORM;
  
 #[ORM\Entity(repositoryClass: LigneCommandeRepository::class)]
